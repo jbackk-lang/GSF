@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:13:05.660782+00:00",
+  "generated_at": "2026-12-11T23:04:39.886512+00:00",
   "generator": "scripts/fetch_gsf_data.py",
   "usa": {
     "fed_funds_upper": 3.75,
@@ -16,10 +16,10 @@
   "eu": {
     "ecb_rate": 2.25,
     "ecb_rate_source": "fallback",
-    "eur_usd": 1.0855
+    "eur_usd": 1.082
   },
   "china": {
-    "usd_cny": 6.6722
+    "usd_cny": 6.6806
   },
   "manual_defaults": {
     "china_lpr_1y": "3,0%",
